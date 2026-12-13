@@ -4,72 +4,100 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Personal portfolio for selected software projects." />
-    <title>Your Name | Portfolio</title>
+    <title>Jerry Biggs | Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="nav-shell">
-      <a class="brand" href="#top" aria-label="Go to top">YN<span>.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="mailto:hello@example.com">Contact</a>
-      </nav>
+      <a class="brand" href="#top" aria-label="JB Digital Forge home">
+        <span class="brand-mark"><img src="JBDFlogo.jpeg" alt="" /></span>
+        <span class="brand-name" aria-hidden="true"><span>JB</span><span>Digital Forge</span></span>
+      </a>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Portfolio / 2026</p>
         <h1 id="hero-title">Building thoughtful digital <em>experiences.</em></h1>
-        <p class="intro">Hi, I'm <strong>Your Name</strong>. I design and build useful products, websites, and experiments.</p>
-        <a class="text-link" href="#projects">View selected work <span aria-hidden="true">&darr;</span></a>
+        <p class="intro">Hi, I'm <strong>Jerry Biggs</strong>. I design and build useful products, websites, and experiments. I focus on creating meaningful and engaging digital experiences. This is a showcase of my selected work.</p>
       </section>
 
       <section class="projects" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
-          <p>01</p>
-          <h2 id="projects-title">Selected projects</h2>
+          <h2 id="projects-title">Built for the real world</h2>
+          <p class="section-description">A few live websites built for businesses and communities.</p>
         </div>
 
         <div class="project-grid">
           <article class="project-card project-card-featured">
-            <div class="project-art project-art-one" aria-label="Project preview placeholder"><span>01</span></div>
+            <div class="project-visuals">
+              <figure class="project-shot">
+                <img
+                  src="biggs-pools-home.png"
+                  alt="Screenshot of the Biggs Pools homepage, with its pool photo and service links"
+                  loading="lazy"
+                />
+                <figcaption>Homepage</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <img
+                  src="biggs-pools-before-after.png"
+                  alt="Before-and-after photos from a pool liner refresh project"
+                  loading="lazy"
+                />
+                <figcaption>Before-and-after project gallery</figcaption>
+              </figure>
+            </div>
             <div class="project-copy">
-              <p class="project-meta">Web app / Development</p>
-              <h3>Project Title One</h3>
-              <p>A short description of the problem, the solution you created, and the impact it made.</p>
-              <a href="#" aria-label="View Project Title One">View project <span aria-hidden="true">&nearr;</span></a>
+              <p class="project-meta">Business website / Next.js</p>
+              <h3>Biggs Pools &amp; Spas</h3>
+              <p>A responsive website for a local pool and hot-tub business, bringing service and product information together with project galleries and clear ways to get in touch.</p>
+              <p class="project-stack">React <span>/</span> TypeScript <span>/</span> Tailwind CSS</p>
+              <div class="project-links">
+                <a href="https://biggspoolsandspas.com/" target="_blank" rel="noopener noreferrer">Visit live site <span aria-hidden="true">&nearr;</span></a>
+                <a href="https://github.com/jbiggs2575-commits/biggs-pools" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">&nearr;</span></a>
+              </div>
             </div>
           </article>
-
-          <article class="project-card">
-            <div class="project-art project-art-two" aria-label="Project preview placeholder"><span>02</span></div>
-            <div class="project-copy">
-              <p class="project-meta">Mobile / UX &amp; UI</p>
-              <h3>Project Title Two</h3>
-              <p>A short description of the product and your contribution to its design or development.</p>
-              <a href="#" aria-label="View Project Title Two">View project <span aria-hidden="true">&nearr;</span></a>
+          <article class="project-card-featured">
+            <div class="project-visuals">
+              <figure class="project-shot">
+                <img
+                  src="living-manna-home.png"
+                  alt="Screenshot of Living Manna Ministries' homepage with its welcome message and visit links"
+                  loading="lazy"
+                />
+                <figcaption>Welcome and visit planning</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <img
+                  src="living-manna-ministries.png"
+                  alt="Community photos from Living Manna Ministries' Ghana outreach page"
+                  loading="lazy"
+                />
+                <figcaption>Ministries and community outreach</figcaption>
+              </figure>
             </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-art project-art-three" aria-label="Project preview placeholder"><span>03</span></div>
             <div class="project-copy">
-              <p class="project-meta">Experiment / Creative coding</p>
-              <h3>Project Title Three</h3>
-              <p>A short description of an experiment, research project, or other piece of work.</p>
-              <a href="#" aria-label="View Project Title Three">View project <span aria-hidden="true">&nearr;</span></a>
+              <p class="project-meta">Church website / Community engagement</p>
+              <h3>Living Manna Ministries Inc.</h3>
+              <p>A welcoming, responsive church website that helps visitors plan a Sunday visit, learn about church life and ministries, and find service details.</p>
+              <p>A date-based daily Bible verse adds a small interactive touch.</p>
+              <p class="project-stack">HTML <span>/</span> CSS <span>/</span> Bootstrap 5 <span>/</span> JavaScript</p>
+              <div class="project-links">
+                <a href="https://livingmannaministries.net/" target="_blank" rel="noopener noreferrer">Visit live site <span aria-hidden="true">&nearr;</span></a>
+                <a href="https://github.com/jbiggs2575-commits/church-lmm" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">&nearr;</span></a>
+              </div>
             </div>
           </article>
         </div>
       </section>
 
       <section class="about" id="about" aria-labelledby="about-title">
-        <div class="section-heading"><p>02</p><h2 id="about-title">About</h2></div>
+        <div class="section-heading"><h2 id="about-title">About</h2></div>
         <div class="about-grid">
           <p class="about-lead">Curious by nature, detail-oriented by practice.</p>
           <div class="about-copy">
-            <p>I'm a developer and designer interested in turning complex ideas into clear, approachable experiences. Replace this paragraph with a short introduction about what you do and what motivates you.</p>
+            <p>I'm a developer and designer interested in turning complex ideas into clear, approachable experiences. I enjoy creating user-friendly interfaces and seamless interactions that make technology accessible to everyone. My goal is to bridge the gap between design and development, ensuring that every project I work on is both visually appealing and functionally robust. Always looking to new challenges and opportunities to learn and grow.</p>
             <p class="skills">Design <span>/</span> Development <span>/</span> Strategy</p>
           </div>
         </div>
@@ -77,8 +105,8 @@
     </main>
 
     <footer>
-      <p>&copy; <span id="year"></span> Your Name</p>
-      <a href="mailto:hello@example.com">hello@example.com</a>
+      <p>&copy; <span id="year"></span> Jerry Biggs</p>
+      <a href="mailto:jbiggs2575@gmail.com">jbiggs2575@gmail.com</a>
       <a href="https://github.com/jbiggs2575-commits" target="_blank" rel="noreferrer">GitHub &nearr;</a>
     </footer>
 
