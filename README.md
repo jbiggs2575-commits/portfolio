@@ -36,6 +36,8 @@ services.html           Services and project process
 contact.html            Contact information
 styles.css              Shared responsive site styles
 script.js               Dynamic footer year
+robots.txt              Search crawler access and sitemap location
+sitemap.xml             Canonical pages for search engines
 assets/
   images/
     favicon.svg           SVG favicon

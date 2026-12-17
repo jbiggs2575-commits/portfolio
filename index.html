@@ -3,8 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Custom, responsive websites for businesses and community organizations. Explore projects by JB Digita Forge." />
-    <title>JB Digita Forge</title>
+    <meta name="description" content="Website design and redesign for Indiana small businesses, churches, nonprofits, and community groups. Responsive sites for clients near and far." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://jbdigitaforge.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="JB Digita Forge" />
+    <meta property="og:title" content="Indiana Web Design &amp; Redesign | JB Digita Forge" />
+    <meta property="og:description" content="Website design and redesign for Indiana small businesses, churches, nonprofits, and community groups. Responsive sites for clients near and far." />
+    <meta property="og:url" content="https://jbdigitaforge.com/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Indiana Web Design &amp; Redesign | JB Digita Forge" />
+    <meta name="twitter:description" content="Website design and redesign for Indiana small businesses, churches, nonprofits, and community groups. Responsive sites for clients near and far." />
+    <title>Indiana Web Design &amp; Redesign | JB Digita Forge</title>
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -23,8 +33,8 @@
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <h1 id="hero-title">Websites built for your <em>next step.</em></h1>
-        <p class="intro">Hi, I'm <strong>Jerry Biggs</strong>. I design and build clear, responsive websites for businesses and community organizations. Take a look at my work or tell me what you have in mind.</p>
+        <h1 id="hero-title">Website design for <em>Indiana</em> businesses and communities.</h1>
+        <p class="intro">Hi, I'm <strong>Jerry Biggs</strong>. I design and build responsive websites for Indiana small businesses, churches, nonprofits, and community organizations. Need a new website or a redesign? I also work with clients beyond Indiana.</p>
         <div class="button-row">
           <a class="button button-primary" href="contact.html">Let's talk about your website</a>
           <a class="button" href="services.html">Explore services</a>
@@ -78,7 +88,7 @@
         <div class="about-grid">
           <p class="about-lead">Curious by nature, detail-oriented by practice.</p>
           <div class="about-copy">
-            <p>I'm a developer and designer interested in turning complex ideas into clear, approachable experiences. I enjoy creating user-friendly interfaces and seamless interactions that make technology accessible to everyone. My goal is to bridge the gap between design and development, ensuring that every project I work on is both visually appealing and functionally robust. Always looking to new challenges and opportunities to learn and grow.</p>
+            <p>I'm a web designer and developer partnering with Indiana businesses and community organizations to create clear, responsive websites. I also work remotely with clients beyond Indiana.</p>
             <p class="skills">Design <span>/</span> Development <span>/</span> Strategy</p>
           </div>
         </div>
@@ -92,6 +102,39 @@
       <a href="https://github.com/jbiggs2575-commits" target="_blank" rel="noreferrer">GitHub &nearr;</a>
     </footer>
 
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://jbdigitaforge.com/#website",
+            "url": "https://jbdigitaforge.com/",
+            "name": "JB Digita Forge",
+            "publisher": { "@id": "https://jbdigitaforge.com/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://jbdigitaforge.com/#organization",
+            "name": "JB Digita Forge",
+            "url": "https://jbdigitaforge.com/",
+            "email": "jbiggs2575@gmail.com",
+            "telephone": "+17654806924"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://jbdigitaforge.com/#website-design",
+            "name": "Website design and redesign",
+            "serviceType": ["Website design", "Website redesign", "Responsive web design"],
+            "provider": { "@id": "https://jbdigitaforge.com/#organization" },
+            "areaServed": [
+              { "@type": "State", "name": "Indiana" },
+              { "@type": "Country", "name": "United States" }
+            ]
+          }
+        ]
+      }
+    </script>
     <script src="script.js"></script>
   </body>
 </html>
