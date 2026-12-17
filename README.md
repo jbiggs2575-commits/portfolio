@@ -52,7 +52,7 @@ assets/
 - The layout adapts to desktop and mobile widths through CSS media queries.
 - Pages include semantic landmarks, image alternatives, navigation state, and keyboard-visible focus styles.
 - Project images use lazy loading on the home page.
-- The only JavaScript behavior is updating the copyright year in the footer.
+- JavaScript updates the copyright year and prepares contact form submissions in the visitor's email app.
 
 ## Deployment
 

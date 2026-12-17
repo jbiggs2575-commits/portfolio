@@ -28,7 +28,27 @@
         <p class="intro">Have a new website in mind, or thinking about improving the one you have? Reach out and tell me a little about it. I’m happy to talk through your ideas.</p>
       </section>
 
-      <section class="contact-section" aria-label="Contact details">
+      <section class="inquiry-section" aria-labelledby="inquiry-title">
+        <h2 id="inquiry-title">Tell me about your project</h2>
+        <p class="inquiry-note">When you submit, your email app will open with your message ready to review and send.</p>
+        <form class="inquiry-form" id="project-inquiry-form">
+          <div class="form-field">
+            <label for="inquiry-name">Your name</label>
+            <input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="100" required />
+          </div>
+          <div class="form-field">
+            <label for="inquiry-contact">Best contact (email or phone)</label>
+            <input id="inquiry-contact" name="contact" type="text" maxlength="200" required />
+          </div>
+          <div class="form-field">
+            <label for="inquiry-description">What are you looking to build?</label>
+            <textarea id="inquiry-description" name="description" rows="5" maxlength="1000" required></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Prepare email</button>
+        </form>
+      </section>
+
+      <section class="contact-section" aria-label="Other ways to get in touch">
         <a class="contact-card" href="mailto:jbiggs2575@gmail.com">
           <span class="contact-label">Email</span>
           <span class="contact-value">jbiggs2575@gmail.com</span>
