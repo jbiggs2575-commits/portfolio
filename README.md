@@ -1,6 +1,6 @@
-# JB Digital Forge Portfolio
+# JB Digita Forge Portfolio
 
-A responsive portfolio website for Jerry Biggs and **JB Digital Forge**, featuring selected web projects, service information, and contact options.
+A responsive portfolio website for Jerry Biggs and **JB Digita Forge**, featuring selected web projects, service information, and contact options.
 
 The site is built with plain HTML, CSS, and JavaScript and does not require a package manager or build step.
 
@@ -39,7 +39,7 @@ script.js               Dynamic footer year
 assets/
   images/
     favicon.svg           SVG favicon
-    JBDFlogo.jpeg         JB Digital Forge logo
+    JBDFlogo.jpeg         JB Digita Forge logo
     *-home.png            Project homepage screenshots
     *-before-after.png    Project gallery screenshot
     living-manna-ministries.png

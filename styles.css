@@ -21,7 +21,7 @@ a { color: inherit; }
 .site-nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: #e48a27; text-underline-offset: 7px; }
 main, footer { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
 .hero { min-height: 620px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-.project-meta, .section-heading p { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; }
+.section-heading p { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; }
 .hero h1 { max-width: 960px; margin: 18px 0 28px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(64px, 9vw, 118px); font-weight: 400; line-height: 0.86; letter-spacing: -0.055em; }
 .hero h1 em { color: #0b5fcc; font-weight: 400; }
 .intro { max-width: 620px; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; }
@@ -68,25 +68,16 @@ main, footer { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
 .projects .section-heading .section-description { max-width: 520px; color: #5f5e56; font-size: 16px; letter-spacing: normal; line-height: 1.5; text-transform: none; }
 .projects .section-heading::after { width: 42px; height: 3px; margin-top: 2px; background: #e48a27; content: ""; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 28px; }
-.project-card-featured { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid var(--line); background: #fff; }
-.project-carousel { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; padding: 16px; border-bottom: 1px solid var(--line); }
-.project-shot { grid-area: 1 / 1; min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--line); background: #fff; opacity: 0; text-align: left; visibility: hidden; transition: opacity 350ms ease, visibility 0s linear 350ms; }
-.project-shot.is-active { opacity: 1; visibility: visible; transition-delay: 0s; }
-.project-shot img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-.project-shot figcaption { min-height: 34px; padding: 8px 10px; color: #5f5e56; font-size: 12px; letter-spacing: 0.04em; }
-@media (prefers-reduced-motion: reduce) {
-  .project-shot { transition: none; }
-}
-.project-copy { display: flex; flex: 1; flex-direction: column; align-items: center; min-width: 0; padding: 24px; }
-.project-copy h3 { margin: 10px 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 34px; font-weight: 400; }
-.project-copy > p:not(.project-meta):not(.project-stack) { max-width: 420px; margin-inline: auto; line-height: 1.55; }
-.project-stack { margin: 24px auto 0; color: #5f5e56; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
-.project-stack span { margin: 0 6px; color: #0b5fcc; }
-.project-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: auto; padding-top: 26px; }
-.project-links a { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 12px 18px; border: 1px solid var(--ink); font-size: 14px; text-decoration: none; }
-.project-links a:first-child { border-color: #0b5fcc; background: #0b5fcc; color: #fff; }
-.project-links a:first-child:hover { background: #084da9; }
-.project-links a:last-child:hover { border-color: #0b5fcc; color: #0b5fcc; }
+.project-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.project-image { min-width: 0; overflow: hidden; background: #f4f3ef; }
+.project-image img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.project-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; min-width: 0; padding: 24px; }
+.project-copy > * { text-align: left; }
+.project-copy h3 { margin: 0 0 10px; font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: 400; }
+.project-copy > p { max-width: 420px; margin: 0; color: #5f5e56; line-height: 1.55; }
+.project-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.project-links a { color: #0b5fcc; font-size: 14px; font-weight: 600; text-decoration: none; }
+.project-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .about-lead { max-width: 540px; margin: 0 auto; font-family: Georgia, "Times New Roman", serif; font-size: clamp(42px, 6vw, 72px); line-height: 0.98; letter-spacing: -0.04em; }
 .about-copy { max-width: 530px; margin-inline: auto; font-size: 18px; line-height: 1.65; }
