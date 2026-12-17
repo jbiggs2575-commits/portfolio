@@ -69,10 +69,14 @@ main, footer { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
 .projects .section-heading::after { width: 42px; height: 3px; margin-top: 2px; background: #e48a27; content: ""; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 28px; }
 .project-card-featured { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid var(--line); background: #fff; }
-.project-visuals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; min-width: 0; padding: 16px; border-bottom: 1px solid var(--line); }
-.project-shot { margin: 0; overflow: hidden; border: 1px solid var(--line); background: #fff; text-align: left; }
+.project-carousel { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; padding: 16px; border-bottom: 1px solid var(--line); }
+.project-shot { grid-area: 1 / 1; min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--line); background: #fff; opacity: 0; text-align: left; visibility: hidden; transition: opacity 350ms ease, visibility 0s linear 350ms; }
+.project-shot.is-active { opacity: 1; visibility: visible; transition-delay: 0s; }
 .project-shot img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-.project-shot figcaption { padding: 8px 10px; color: #5f5e56; font-size: 12px; letter-spacing: 0.04em; }
+.project-shot figcaption { min-height: 34px; padding: 8px 10px; color: #5f5e56; font-size: 12px; letter-spacing: 0.04em; }
+@media (prefers-reduced-motion: reduce) {
+  .project-shot { transition: none; }
+}
 .project-copy { display: flex; flex: 1; flex-direction: column; align-items: center; min-width: 0; padding: 24px; }
 .project-copy h3 { margin: 10px 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 34px; font-weight: 400; }
 .project-copy > p:not(.project-meta):not(.project-stack) { max-width: 420px; margin-inline: auto; line-height: 1.55; }
@@ -111,7 +115,6 @@ footer a:hover { text-decoration: underline; text-underline-offset: 5px; }
   .section-heading { gap: 12px; }
   .project-grid, .about-grid { grid-template-columns: 1fr; }
   .project-grid { gap: 28px; }
-  .project-visuals { grid-template-columns: 1fr; }
   .project-copy { padding: 24px 18px; }
   .about-copy { margin-top: 20px; }
   footer { gap: 12px; align-content: center; }
