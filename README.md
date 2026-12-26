@@ -37,6 +37,7 @@ contact.html            Contact information
 styles.css              Shared responsive site styles
 script.js               Dynamic footer year
 robots.txt              Search crawler access and sitemap location
+ads.txt                 Google AdSense authorized seller record
 sitemap.xml             Canonical pages for search engines
 assets/
   images/
