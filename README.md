@@ -41,7 +41,7 @@ ads.txt                 Google AdSense authorized seller record
 sitemap.xml             Canonical pages for search engines
 assets/
   images/
-    favicon.svg           SVG favicon
+    favicon.svg           Favicon crop of the JB Digita Forge logo mark
     JBDFlogo.jpeg         JB Digita Forge logo
     *-home.png            Project homepage screenshots
     *-before-after.png    Project gallery screenshot
